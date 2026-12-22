@@ -3,74 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08090d">
-  <meta name="description" content="Portfolio of RAVIKUMAR BADRINARAYANA, a computer science student and aspiring software engineer.">
-  <title>RAVIKUMAR BADRINARAYANA — Portfolio</title>
+  <meta name="theme-color" content="#090b0a">
+  <meta name="description" content="Ravikumar Badrinarayana — Computer Science student, developer, and builder of useful digital experiences.">
+  <meta property="og:title" content="Ravikumar Badrinarayana — Developer Portfolio">
+  <meta property="og:description" content="A collection of projects, experiments, and things I'm learning to build.">
+  <title>Ravikumar Badrinarayana — Developer & Builder</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
+  <div class="progress-track"><span id="scroll-progress"></span></div>
+  <div class="grain" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Home">RB<span>.</span></a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <a class="brand" href="#home" aria-label="Ravikumar home"><span class="brand-mark">R<span>.</span>B</span><span class="brand-name">RAVIKUMAR<br><small>DEVELOPER PORTFOLIO</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
       <div class="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+        <a href="#about">About <sup>01</sup></a><a href="#skills">Stack <sup>02</sup></a><a href="#work">Selected work <sup>03</sup></a><a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
       </div>
     </nav>
   </header>
-
   <main>
     <section class="hero wrap" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
-        <h1>Building digital<br>things with <em>purpose.</em></h1>
-        <p class="hero-lead">Hey, I'm <strong>RAVIKUMAR BADRINARAYANA</strong> — a computer science student and aspiring software engineer who enjoys turning curious ideas into useful experiences.</p>
-        <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="#contact">Get in touch <span>↗</span></a></div>
-        <div class="hero-meta"><span>BASED IN INDIA</span><span class="meta-line"></span><span>B.TECH · COMPUTER SCIENCE</span></div>
+        <div class="availability"><span class="pulse"></span> COMPUTER SCIENCE STUDENT <span class="availability-divider">/</span> INDIA</div>
+        <p class="hero-kicker">HELLO, WORLD. I'M</p>
+        <h1>Ravikumar<br><span class="surname">Badrinarayana<span class="period">.</span></span></h1>
+        <div class="hero-bottom">
+          <p class="hero-description">I build thoughtful digital experiences, experiment with emerging technology, and turn ideas into things people can actually use.</p>
+          <div class="hero-buttons"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-quiet" href="mailto:249xa05253@gprec.ac.in">Get in touch ↗</a></div>
+        </div>
       </div>
-      <div class="hero-art" aria-label="Abstract decorative gradient artwork">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="art-core"><span>BUILD</span><b>✳</b><span>· LEARN ·</span></div>
-        <div class="art-label label-top">CREATIVE<br>DEVELOPMENT</div><div class="art-label label-bottom">EST. 2026<br>ALWAYS ITERATING</div>
-        <span class="art-cross cross-one">+</span><span class="art-cross cross-two">+</span>
+      <div class="hero-visual" aria-label="Abstract geometric artwork">
+        <div class="visual-grid"></div><div class="visual-glow"></div>
+        <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+        <div class="monogram"><span>RB</span><b>✳</b></div>
+        <div class="visual-orbit-dot"></div>
+        <div class="visual-note note-a">DESIGN<br>WITH INTENT</div><div class="visual-note note-b">CODE<br>WITH CURIOSITY</div>
+        <div class="visual-coordinate">14°40' N&nbsp; / &nbsp;77°36' E</div>
       </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      <div class="hero-footer"><span>SCROLL TO EXPLORE <b>↓</b></span><span>PORTFOLIO / 2026</span></div>
     </section>
-
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>BUILD WITH PURPOSE</span><i>✳</i><span>STAY CURIOUS</span><i>✳</i><span>LEARN BY DOING</span><i>✳</i><span>BUILD WITH PURPOSE</span><i>✳</i><span>STAY CURIOUS</span><i>✳</i><span>LEARN BY DOING</span><i>✳</i></div></div>
     <section class="section wrap about-section" id="about">
-      <div class="section-index">01 / ABOUT</div>
-      <div class="about-grid"><h2>Curious mind.<br><em>Builder's mindset.</em></h2><div class="about-copy"><p>I'm currently pursuing a B.Tech in Computer Science and Engineering at G. Pulla Reddy Engineering College. I enjoy learning by building, exploring how software works, and solving problems one step at a time.</p><p>My interests include web development, practical AI-powered tools, and creating clean, thoughtful user experiences. I'm always looking to learn from real projects and collaborate with people who love building.</p><a class="inline-link" href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div></div>
+      <div class="section-label"><span>01 / THE PERSON</span><span class="label-line"></span><span>ABOUT ME</span></div>
+      <div class="about-layout"><h2>Curiosity is my<br> <em>starting point.</em></h2><div class="about-copy"><p class="about-lead">I'm a Computer Science and Engineering student at <strong>G. Pulla Reddy Engineering College</strong>, learning to build software that feels as good to use as it is to engineer.</p><p>I enjoy moving between frontend experiences, backend logic, and practical AI experiments. My favourite way to learn is to take an idea, break it into smaller problems, and build a working version.</p><p>I'm still early in the journey — and that's what makes it exciting. Every project is a chance to get sharper, ask better questions, and make something better than the last.</p><a class="underlined-link" href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">A little more on GitHub <span>↗</span></a></div></div>
+      <div class="about-facts"><div><span>01</span><b>Learn by building</b></div><div><span>02</span><b>Curious about AI</b></div><div><span>03</span><b>Focused on the details</b></div></div>
     </section>
-
-    <section class="section wrap" id="skills">
-      <div class="section-index">02 / TOOLKIT</div>
-      <div class="section-heading"><h2>Tools I work <em>with.</em></h2><p>Technologies I'm learning and using to bring ideas to life.</p></div>
+    <section class="section skills-section" id="skills"><div class="wrap">
+      <div class="section-label"><span>02 / THE TOOLKIT</span><span class="label-line"></span><span>SKILLS & TECHNOLOGIES</span></div>
+      <div class="section-intro"><h2>My current<br><em>building blocks.</em></h2><p>A growing toolkit. These are the languages, tools, and concepts I've been learning and putting into practice.</p></div>
       <div class="skill-grid">
-        <article class="skill-card"><span class="skill-number">01</span><h3>Languages</h3><div class="chips"><span>Python</span><span>JavaScript</span><span>C</span></div></article>
-        <article class="skill-card"><span class="skill-number">02</span><h3>Web</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
-        <article class="skill-card"><span class="skill-number">03</span><h3>Tools & concepts</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Linux</span><span>Streamlit</span><span>RAG basics</span></div></article>
+        <article class="skill-card"><div class="skill-head"><span>01</span><span class="skill-icon">⌘</span></div><h3>Languages</h3><p>The fundamentals I use to think through problems and write software.</p><div class="skill-tags"><span>Python</span><span>JavaScript</span><span>C</span></div></article>
+        <article class="skill-card"><div class="skill-head"><span>02</span><span class="skill-icon">◫</span></div><h3>Web development</h3><p>Building accessible, responsive interfaces and connecting them to logic.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><div class="skill-head"><span>03</span><span class="skill-icon">⌬</span></div><h3>Tools & concepts</h3><p>Tools and ideas that support my development workflow and experiments.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Linux</span><span>Streamlit</span><span>RAG basics</span></div></article>
       </div>
-    </section>
-
+    </div></section>
     <section class="section wrap work-section" id="work">
-      <div class="section-index">03 / SELECTED WORK</div>
-      <div class="section-heading"><h2>Things I've been <em>building.</em></h2><p>A few projects from my learning journey. More experiments coming soon.</p></div>
+      <div class="section-label"><span>03 / THE WORK</span><span class="label-line"></span><span>SELECTED PROJECTS</span></div>
+      <div class="section-intro"><h2>Made with intent.<br><em>Built to learn.</em></h2><p>A selection of projects and experiments from my journey so far. Each one taught me something new.</p></div>
       <div class="project-list">
-        <article class="project-card"><div class="project-visual visual-purple"><span class="visual-symbol">◎</span><span class="visual-caption">DISCUSS · DEBATE · DISCOVER</span></div><div class="project-info"><div class="project-top"><span class="project-type">WEB APPLICATION · IN PROGRESS</span><span class="project-count">01</span></div><h3>IdeaMeet</h3><p>A debate platform concept designed to help people exchange perspectives, discuss topics, and learn through conversation.</p><div class="project-tags"><span>JavaScript</span><span>Node.js</span><span>Socket.IO</span></div><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div></article>
-        <article class="project-card"><div class="project-visual visual-blue"><span class="visual-symbol">{ }</span><span class="visual-caption">STRUCTURE · VALIDATE · PARSE</span></div><div class="project-info"><div class="project-top"><span class="project-type">PYTHON · LEARNING PROJECT</span><span class="project-count">02</span></div><h3>Bug & Complaint Parser</h3><p>A small Python project using Pydantic to turn unstructured bug reports and complaints into validated, structured data.</p><div class="project-tags"><span>Python</span><span>Pydantic</span><span>Data validation</span></div><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div></article>
-        <article class="project-card"><div class="project-visual visual-green"><span class="visual-symbol">⌘</span><span class="visual-caption">ASK · RETRIEVE · LEARN</span></div><div class="project-info"><div class="project-top"><span class="project-type">AI / RAG · LEARNING PROJECT</span><span class="project-count">03</span></div><h3>Syllabus & Notes Assistant</h3><p>A retrieval-augmented learning project exploring how embeddings and vector search can help answer questions from personal study notes.</p><div class="project-tags"><span>Python</span><span>Embeddings</span><span>Streamlit</span></div><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-debate"><div class="art-topline"><span>IDEAMEET / 001</span><span>IN PROGRESS</span></div><div class="debate-graphic"><span class="bubble bubble-one">IDEAS</span><span class="versus">↔</span><span class="bubble bubble-two">VIEWS</span></div><div class="art-bottomline">A SPACE FOR BETTER CONVERSATIONS</div></div><div class="project-content"><div class="project-meta"><span>01 — WEB APPLICATION</span><span>2026</span></div><h3>IdeaMeet</h3><p>A debate platform concept designed to help people exchange perspectives, discuss topics, and learn through structured conversations.</p><div class="project-tags"><span>JavaScript</span><span>Node.js</span><span>Socket.IO</span></div><a class="project-link" href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">View project <span>↗</span></a></div></article>
+        <article class="project-card"><div class="project-art art-parser"><div class="art-topline"><span>PARSER / 002</span><span>PYTHON</span></div><div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><code><span>class</span> Complaint(BaseModel):<br>&nbsp; type: str<br>&nbsp; severity: str<br>&nbsp; status: str<br><b>✓ validated</b></code></div><div class="art-bottomline">FROM MESSY TEXT TO STRUCTURED DATA</div></div><div class="project-content"><div class="project-meta"><span>02 — DEVELOPER TOOL</span><span>2026</span></div><h3>Bug & Complaint Parser</h3><p>A Python project using Pydantic to turn unstructured bug reports and complaints into clean, validated, structured data.</p><div class="project-tags"><span>Python</span><span>Pydantic</span><span>Validation</span></div><a class="project-link" href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">View project <span>↗</span></a></div></article>
+        <article class="project-card"><div class="project-art art-rag"><div class="art-topline"><span>STUDY ASSISTANT / 003</span><span>AI EXPERIMENT</span></div><div class="rag-graphic"><div class="rag-node node-a">NOTES</div><div class="rag-node node-b">VECTOR<br>SEARCH</div><div class="rag-node node-c">ANSWER</div><div class="rag-line line-a"></div><div class="rag-line line-b"></div></div><div class="art-bottomline">YOUR NOTES, READY TO ANSWER</div></div><div class="project-content"><div class="project-meta"><span>03 — AI / RAG</span><span>2026</span></div><h3>Syllabus & Notes Assistant</h3><p>A retrieval-augmented learning project exploring embeddings and vector search to answer questions from personal study notes.</p><div class="project-tags"><span>Python</span><span>Embeddings</span><span>Streamlit</span></div><a class="project-link" href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">View project <span>↗</span></a></div></article>
       </div>
+      <p class="project-footnote">MORE EXPERIMENTS, MORE ITERATIONS. THIS IS JUST THE BEGINNING.</p>
     </section>
-
-    <section class="section wrap contact-section" id="contact">
-      <div class="section-index">04 / CONTACT</div><div class="contact-panel"><p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br><em>something meaningful.</em></h2><p>I'm open to connecting, learning, and exploring opportunities. Feel free to reach out.</p><a class="button primary" href="mailto:249xa05253@gprec.ac.in">Say hello <span>↗</span></a><div class="contact-links"><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
-    </section>
+    <section class="contact-section" id="contact"><div class="wrap contact-wrap"><div class="section-label"><span>04 / THE NEXT STEP</span><span class="label-line"></span><span>GET IN TOUCH</span></div><div class="contact-main"><p class="contact-kicker">HAVE SOMETHING IN MIND?</p><h2>Let's build<br><em>what's next.</em></h2><div class="contact-aside"><p>Open to conversations, collaborations, internships, and opportunities to learn with great people.</p><a class="button button-primary" href="mailto:249xa05253@gprec.ac.in">Start a conversation <span>↗</span></a></div></div><div class="contact-bottom"><a href="mailto:249xa05253@gprec.ac.in">249xa05253@gprec.ac.in</a><div><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div></div></div></section>
   </main>
-  <footer class="footer wrap"><a class="brand" href="#home">RB<span>.</span></a><p>Designed & built with curiosity.</p><span>© <span id="year"></span> · ALL RIGHTS RESERVED</span></footer>
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">R<span>.</span>B</span></a><p>Designed with curiosity. Built with purpose.</p><span>© <span id="year"></span> RAVIKUMAR BADRINARAYANA</span><a class="back-top" href="#home" aria-label="Back to top">↑</a></footer>
 </body>
 </html>
