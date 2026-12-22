@@ -23,3 +23,19 @@
 .form-status.error{color:#ffaaa0}
 .form-honeypot{position:absolute!important;left:-5000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 @media(max-width:720px){.contact-main{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-field-wide{grid-column:auto}.form-submit-row{align-items:stretch;flex-direction:column}.form-submit{align-self:flex-start}.contact-form-heading{font-size:8px}}
+
+
+/* Softer rounded corners */
+.skill-card,
+.project-card,
+.contact-form,
+.form-field input,
+.form-field textarea,
+.code-window,
+.back-top,
+.nav-links .nav-contact,
+.button,
+.skill-tags span,
+.project-tags span {
+  border-radius: 20px;
+}
