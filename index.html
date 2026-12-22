@@ -34,7 +34,7 @@
         <h1>Ravikumar<br><span class="surname">Badrinarayana<span class="period">.</span></span></h1>
         <div class="hero-bottom">
           <p class="hero-description">I build thoughtful digital experiences, experiment with emerging technology, and turn ideas into things people can actually use.</p>
-          <div class="hero-buttons"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-quiet" href="mailto:249xa05253@gprec.ac.in">Get in touch ↗</a></div>
+          <div class="hero-buttons"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-quiet" href="#contact">Get in touch ↗</a></div>
         </div>
       </div>
       <div class="hero-visual" aria-label="Abstract geometric artwork">
@@ -72,7 +72,29 @@
       </div>
       <p class="project-footnote">MORE EXPERIMENTS, MORE ITERATIONS. THIS IS JUST THE BEGINNING.</p>
     </section>
-    <section class="contact-section" id="contact"><div class="wrap contact-wrap"><div class="section-label"><span>04 / THE NEXT STEP</span><span class="label-line"></span><span>GET IN TOUCH</span></div><div class="contact-main"><p class="contact-kicker">HAVE SOMETHING IN MIND?</p><h2>Let's build<br><em>what's next.</em></h2><div class="contact-aside"><p>Open to conversations, collaborations, internships, and opportunities to learn with great people.</p><a class="button button-primary" href="mailto:249xa05253@gprec.ac.in">Start a conversation <span>↗</span></a></div></div><div class="contact-bottom"><a href="mailto:249xa05253@gprec.ac.in">249xa05253@gprec.ac.in</a><div><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div></div></section>
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-wrap">
+        <div class="section-label"><span>04 / THE NEXT STEP</span><span class="label-line"></span><span>GET IN TOUCH</span></div>
+        <div class="contact-main">
+          <div><p class="contact-kicker">HAVE SOMETHING IN MIND?</p><h2>Let's build<br><em>what's next.</em></h2></div>
+          <div class="contact-aside"><p>Open to conversations, collaborations, internships, and opportunities to learn with great people. Share a few details and I'll get back to you.</p><a class="contact-email-link" href="mailto:249xa05253@gprec.ac.in">Prefer email? 249xa05253@gprec.ac.in ↗</a></div>
+        </div>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xbgyznwg" method="POST">
+          <div class="contact-form-heading"><span>YOUR DETAILS</span><span>ALL FIELDS REQUIRED</span></div>
+          <div class="form-grid">
+            <label class="form-field"><span>FULL NAME</span><input type="text" name="full_name" autocomplete="name" minlength="2" maxlength="80" placeholder="Your full name" required></label>
+            <label class="form-field"><span>EMAIL ADDRESS</span><input type="email" name="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required></label>
+            <label class="form-field"><span>COUNTRY</span><input type="text" name="country" autocomplete="country-name" minlength="2" maxlength="80" placeholder="Your country" required></label>
+            <label class="form-field"><span>SUBJECT</span><input type="text" name="subject" minlength="3" maxlength="120" placeholder="What would you like to discuss?" required></label>
+            <label class="form-field form-field-wide"><span>MESSAGE</span><textarea name="message" rows="5" minlength="10" maxlength="3000" placeholder="Write your message..." required></textarea></label>
+          </div>
+          <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <div class="form-submit-row"><p>I'll only use these details to respond to your message.</p><button class="button button-primary form-submit" type="submit"><span class="submit-label">Send message</span><span aria-hidden="true">↗</span></button></div>
+          <p class="form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact-bottom"><a href="mailto:249xa05253@gprec.ac.in">249xa05253@gprec.ac.in</a><div><a href="https://github.com/AshLucario189" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div>
+      </div>
+    </section>
   </main>
   <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">R<span>.</span>B</span></a><p>Designed with curiosity. Built with purpose.</p><span>© <span id="year"></span> RAVIKUMAR BADRINARAYANA</span><a class="back-top" href="#home" aria-label="Back to top">↑</a></footer>
 </body>
