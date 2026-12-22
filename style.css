@@ -61,3 +61,91 @@
 .window-dots i {
   border-radius: 20px;
 }
+
+
+/* Blue accent palette — replaces the previous green/lime theme */
+:root {
+  --bg: #090d14;
+  --surface: #101722;
+  --surface2: #151f2d;
+  --line: #29384a;
+  --acid: #69adff;
+}
+::selection { background: #69adff; color: #07111f; }
+.progress-track span { background: var(--acid); }
+.brand-mark > span,
+.nav-links > a:hover,
+.nav-contact span,
+.hero-kicker,
+.period,
+.pulse,
+.hero-footer b,
+.ticker-track i,
+.section-label,
+.section h2 em,
+.skill-head,
+.skill-card:hover,
+.project-link span,
+.back-top { color: var(--acid); }
+.pulse {
+  background: var(--acid);
+  box-shadow: 0 0 0 5px rgba(105,173,255,.12), 0 0 14px rgba(105,173,255,.65);
+}
+.visual-grid {
+  background-image: linear-gradient(rgba(105,173,255,.09) 1px,transparent 1px), linear-gradient(90deg,rgba(105,173,255,.09) 1px,transparent 1px);
+}
+.visual-glow {
+  background: radial-gradient(circle,rgba(67,139,222,.24),rgba(42,83,135,.10) 45%,transparent 70%);
+}
+.visual-ring { border-color: rgba(105,173,255,.3); }
+.ring-b { border-color: rgba(183,160,255,.3); }
+.monogram {
+  background: linear-gradient(145deg,#23364d,#111a27 65%);
+  border-color: rgba(105,173,255,.5);
+  box-shadow: 0 0 70px rgba(105,173,255,.14),inset 0 0 35px rgba(105,173,255,.09);
+}
+.monogram b { color: var(--acid); }
+.visual-orbit-dot { background: var(--acid); box-shadow: 0 0 20px var(--acid); }
+.button-primary { background: var(--acid); color: #081321; }
+.button-primary:hover { background: #91c4ff; }
+.ticker { background: #0d131d; }
+.skill-card {
+  background: linear-gradient(145deg,#151f2b,#101722);
+  border-color: #29384a;
+}
+.skill-card:hover { border-color: #568ac4; background: #17263a; }
+.skill-tags span,.project-tags span { border-color: #394b61; }
+.project-card { border-color: #2a394c; background: #101722; }
+.project-card:hover { border-color: #568ac4; }
+.art-debate { background: radial-gradient(circle at 48% 48%,#263f5e,#1a2b40 56%,#111b29); }
+.bubble-one { background: var(--acid); color: #081321; }
+.project-content h3 { color: var(--ink); }
+.contact-section {
+  background: #69adff;
+  color: #081321;
+}
+.contact-section .section-label { color: #173b65; }
+.contact-section .section-label > span:last-child { color: #254e7a; }
+.contact-section .label-line { background: #3e75b2; }
+.contact-kicker { color: #254e7a; }
+.contact-main h2 em { color: #174b83; }
+.contact-aside p { color: #173b65; }
+.contact-section .button-primary { background: #0b1727; color: #e5f2ff; }
+.contact-section .button-primary:hover { background: #17365b; }
+.contact-email-link { color: #102d4d; border-bottom-color: rgba(8,19,33,.45); }
+.contact-bottom { border-top-color: rgba(8,19,33,.25); }
+.contact-bottom > a { color: #102d4d; }
+.contact-bottom > div a { color: #173b65; }
+.contact-form { background: #101722; }
+.contact-form-heading { color: var(--acid); border-bottom-color: #303f52; }
+.form-field input,.form-field textarea {
+  background: #172232;
+  border-color: #354a63;
+}
+.form-field input:focus,.form-field textarea:focus {
+  border-color: var(--acid);
+  box-shadow: 0 0 0 3px rgba(105,173,255,.12);
+}
+.form-status { color: var(--acid); }
+.back-top { border-color: #465b76; }
+.back-top:hover { background: #1a2a40; }
