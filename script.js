@@ -60,6 +60,46 @@
     ".section-label, .about-layout, .about-facts, .section-intro, .skill-card, .project-card, .project-footnote, .contact-main, .contact-bottom"
   );
 
+
+  const contactForm = document.querySelector("#contact-form");
+  const formStatus = document.querySelector("#contact-form-status");
+  if (contactForm && formStatus) {
+    contactForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!contactForm.reportValidity()) return;
+
+      const submitButton = contactForm.querySelector('button[type="submit"]');
+      const submitLabel = submitButton?.querySelector(".submit-label");
+      const originalLabel = submitLabel?.textContent || "Send message";
+      formStatus.textContent = "";
+      formStatus.classList.remove("error");
+      if (submitButton) submitButton.disabled = true;
+      if (submitLabel) submitLabel.textContent = "Sending...";
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: "POST",
+          body: new FormData(contactForm),
+          headers: { Accept: "application/json" }
+        });
+        const result = await response.json().catch(() => ({}));
+        if (response.ok) {
+          contactForm.reset();
+          formStatus.textContent = "Thanks for reaching out! Your message has been sent successfully.";
+        } else {
+          const detail = Array.isArray(result.errors) ? result.errors.map((item) => item.message).filter(Boolean).join(" ") : "";
+          throw new Error(detail || "Your message could not be sent. Please try again in a moment.");
+        }
+      } catch (error) {
+        formStatus.textContent = error.message || "Something went wrong. Please try again.";
+        formStatus.classList.add("error");
+      } finally {
+        if (submitButton) submitButton.disabled = false;
+        if (submitLabel) submitLabel.textContent = originalLabel;
+      }
+    });
+  }
+
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduceMotion || !("IntersectionObserver" in window)) {
     revealTargets.forEach((element) => element.classList.add("visible"));
