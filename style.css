@@ -39,3 +39,25 @@
 .project-tags span {
   border-radius: 20px;
 }
+
+
+/* Consistent soft curves across portfolio panels and controls */
+.skill-card,
+.project-card,
+.project-art,
+.contact-form,
+.form-field input,
+.form-field textarea,
+.code-window,
+.rag-node,
+.bubble,
+.monogram,
+.visual-ring,
+.nav-links .nav-contact,
+.button,
+.back-top,
+.skill-tags span,
+.project-tags span,
+.window-dots i {
+  border-radius: 20px;
+}
