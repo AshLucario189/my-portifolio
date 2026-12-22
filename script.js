@@ -82,16 +82,25 @@
           body: new FormData(contactForm),
           headers: { Accept: "application/json" }
         });
-        const result = await response.json().catch(() => ({}));
+        const responseText = await response.text();
+        let result = {};
+        try { result = responseText ? JSON.parse(responseText) : {}; } catch (_) {}
+
         if (response.ok) {
           contactForm.reset();
           formStatus.textContent = "Thanks for reaching out! Your message has been sent successfully.";
         } else {
-          const detail = Array.isArray(result.errors) ? result.errors.map((item) => item.message).filter(Boolean).join(" ") : "";
-          throw new Error(detail || "Your message could not be sent. Please try again in a moment.");
+          const detail = Array.isArray(result.errors)
+            ? result.errors.map((item) => item.message).filter(Boolean).join(" ")
+            : (result.error || result.message || "");
+          throw new Error(detail
+            ? `Formspree rejected the submission (HTTP ${response.status}): ${detail}`
+            : `Formspree returned HTTP ${response.status}. Check that the form ID is correct, the form is enabled, and its recipient email is verified in Formspree.`);
         }
       } catch (error) {
-        formStatus.textContent = error.message || "Something went wrong. Please try again.";
+        formStatus.textContent = error instanceof TypeError
+          ? "The form could not reach Formspree. Check your internet connection or browser extensions and try again."
+          : (error.message || "Something went wrong. Please try again.");
         formStatus.classList.add("error");
       } finally {
         if (submitButton) submitButton.disabled = false;
