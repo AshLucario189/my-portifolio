@@ -177,3 +177,99 @@ a{color:inherit}
 .skill-card h3{font-size:17px}
 .project-details h3{font-size:27px}
 }
+
+
+/* Subtle continuous motion — decorative only */
+@keyframes ambient-drift {
+  0%,100% { transform: translate3d(0,0,0) scale(1); }
+  50% { transform: translate3d(24px,-18px,0) scale(1.08); }
+}
+@keyframes grid-drift {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 44px 28px, 44px 28px; }
+}
+@keyframes orbit-breathe {
+  0%,100% { transform: translate3d(0,0,0) rotate(0deg); opacity:.7; }
+  50% { transform: translate3d(-12px,10px,0) rotate(7deg); opacity:1; }
+}
+@keyframes line-glide {
+  0% { background-position: -70px 0; }
+  100% { background-position: 130px 0; }
+}
+@keyframes status-pulse {
+  0%,100% { box-shadow: 0 0 0 5px rgba(64,145,255,.10), 0 0 0 0 rgba(79,159,255,0); }
+  50% { box-shadow: 0 0 0 5px rgba(64,145,255,.08), 0 0 0 9px rgba(79,159,255,.04); }
+}
+.hero {
+  position:relative;
+  isolation:isolate;
+}
+.hero::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:min(58vw,720px);
+  aspect-ratio:1;
+  right:-16%;
+  top:8%;
+  border-radius:50%;
+  pointer-events:none;
+  background:radial-gradient(circle,rgba(36,105,183,.15) 0%,rgba(25,70,120,.07) 35%,transparent 70%);
+  filter:blur(18px);
+  animation:ambient-drift 22s ease-in-out infinite;
+}
+.hero::after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0 -6vw;
+  pointer-events:none;
+  opacity:.16;
+  background-image:linear-gradient(rgba(125,169,219,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(125,169,219,.10) 1px,transparent 1px);
+  background-size:44px 44px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 90%);
+  animation:grid-drift 32s linear infinite;
+}
+.status-dot { animation:status-pulse 3.8s ease-in-out infinite; }
+.profile-panel:before { animation:orbit-breathe 16s ease-in-out infinite; }
+.section-heading i {
+  background-image:linear-gradient(90deg,#3b5878 0%,#75b7ff 48%,#3b5878 100%);
+  background-size:200% 100%;
+  animation:line-glide 8s linear infinite;
+}
+.project-art::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:.19;
+  background-image:linear-gradient(rgba(151,190,235,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(151,190,235,.12) 1px,transparent 1px);
+  background-size:34px 34px;
+  mask-image:radial-gradient(ellipse at center,#000 0%,transparent 78%);
+  animation:grid-drift 26s linear infinite;
+}
+.project-art > * { position:relative; z-index:1; }
+.project { transition:border-color .35s ease,transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease; }
+.project:hover {
+  transform:translateY(-5px);
+  border-color:#45688f;
+  box-shadow:0 22px 55px rgba(0,0,0,.18);
+}
+.skill-card { transition:transform .35s ease,border-color .35s ease,background .35s ease; }
+.skill-card:hover {
+  transform:translateY(-5px);
+  border-color:#45688f;
+  background:#111d2c;
+}
+.button-blue { box-shadow:0 0 0 rgba(79,159,255,0); }
+.button-blue:hover { box-shadow:0 8px 28px rgba(79,159,255,.18); }
+@media (max-width:700px) {
+  .hero::before { width:115vw; right:-42%; top:12%; opacity:.75; }
+  .hero::after { inset:0 -5vw; background-size:36px 36px; }
+  .project:hover,.skill-card:hover { transform:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero::before,.hero::after,.status-dot,.profile-panel:before,.section-heading i,.project-art::before { animation:none!important; }
+  .project,.skill-card,.button { transition:none!important; }
+}
